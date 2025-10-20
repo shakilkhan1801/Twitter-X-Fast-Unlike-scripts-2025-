@@ -2,6 +2,7 @@
 Twitter/X Fast Unlike All - Smooth Scroll Version (2025)
 Unlikes all your liked tweets
 Unlike 1 → Scroll 1 post smoothly
+https://github.com/shakilkhan1801/Twitter-X-Fast-Unlike-scripts-2025-.git
 */
 
 const wait = (ms) => new Promise(resolve => setTimeout(resolve, ms));
